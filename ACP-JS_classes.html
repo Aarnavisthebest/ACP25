@@ -1,0 +1,46 @@
+<html>
+<head>
+    <title>ACP JSclasses intro</title>
+</head>
+<body>
+    <p>Create class with expand,super and inherit</p>
+        <p id="Aarnav"></p>
+        <p id="Ayan"></p>
+        <p id="Jay"></p>
+        <p id="Jared"></p>
+        <p id ="Katherine"></p>
+        <p id="Farley"></p>
+        <p id="Gray"></p>
+        <script>
+            class Student {
+                constructor(name, year) {
+                    this.name = name;
+                    this.year = year;
+                }
+                age() {
+                    let date = new Date();
+                    return date.getFullYear() - this.year;
+                }
+            }
+            student1 = new Student("Aarnav", 2013);
+            document.getElementById("Aarnav").innerHTML = "My name is " + student1.name + " I was born in " + student1.year + " and my age is " + student1.age();
+            student2 = new Student("Ayan", 2017);
+            document.getElementById("Ayan").innerHTML = "My name is " + student2.name + " I was born in " + student2.year + " and my age is " + student2.age();
+            student3 = new Student("Jay", 2014);
+            document.getElementById("Jay").innerHTML = "My name is " + student3.name + " I was born in " + student3.year + " and my age is " + student3.age();
+            student4 = new Student("Jared", 1999);
+            document.getElementById("Jared").innerHTML = "My name is " + student4.name + " I was born in " + student4.year + " and my age is " + student4.age();
+            student5 = new Student("Katherine", 1980);
+            document.getElementById("Katherine").innerHTML = "My name is " + student5.name + " I was born in " + student5.year + " and my age is " + student5.age();
+            student6 = new Student("Farley", 2000);
+            document.getElementById("Farley").innerHTML = "My name is " + student6.name + " I was born in " + student6.year + " and my age is " + student6.age();
+            student7 = new Student("Gray", 2025,);
+            document.getElementById("Gray").innerHTML = "My name is " + student7.name + " I was born in " + student7.year + " and my age is " + student7.age();
+            
+            if (student7.age() <= 0) {
+                document.getElementById("Gray").innerHTML += "<br> I was just born!";
+            }
+            
+        </script>
+</body>
+</html>
